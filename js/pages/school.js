@@ -1,5 +1,5 @@
-import "../base.js?v=20261031125054";
-import "../i18n/pages/school.js?v=20261031125054";
+import "../base.js?v=20261211200808";
+import "../i18n/pages/school.js?v=20261211200808";
 
 function setBgClass(bgClass) {
     document.body.classList.forEach(c => {

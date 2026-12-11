@@ -1,4 +1,4 @@
-import "../core.js?v=20261031125054";
+import "../core.js?v=20261211200808";
 
 window.i18nRegister({
     it: {
