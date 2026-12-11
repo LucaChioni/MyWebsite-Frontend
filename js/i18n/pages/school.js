@@ -4,7 +4,7 @@ window.i18nRegister({
     it: {
         school_title: "Il mio percorso scolastico",
         school_content_1: "Il mio percorso scolastico non è niente di incredibile, si incasina un po’ a un certo punto, ma poi si aggiusta alla fine.",
-        school_content_2: "La fonte dei miei problemi penso sia la dislessia, ma non ho fatto nessun test, quindi non posso dirlo con certezza. Ciò che so per certo è che la mia vita scolastica mi è sempre parsa più complicata rispetto a quella degli altri. Ma forse è una cosa che direbbero tante persone.",
+        school_content_2: "La fonte dei miei problemi penso sia la dislessia, ma non ho fatto nessun test, quindi non posso dirlo con certezza. Ciò che so per certo è che la mia vita scolastica mi è sempre parsa più complicata rispetto a quella degli altri. Ma forse è una cosa che direbbero in tanti.",
         school_content_3: "Il problema è stato soprattutto all'inizio, quando la spiegazione di tutto veniva attribuita al classico \"è bravo, ma non si applica\". Quindi tutto quello che dovevo fare era semplicemente \"applicarmi di più\". Cosa che ho fatto ovviamente e il risultato è stato senza dubbio soddisfacente: notti insonni passate sui libri e un odio profondo per il sistema scolastico, per la vita e per tutto quanto.",
         school_content_4: "Qua sotto metto un breve riassunto delle scuole che ho frequentato. Non ho fatto l’università, quindi l’unica cosa che ha senso raccontare credo siano le superiori.",
         school_content_5: "Liceo Scientifico Statale \"Enrico Fermi\"",
